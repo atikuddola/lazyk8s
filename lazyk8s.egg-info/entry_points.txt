@@ -1,0 +1,2 @@
+[console_scripts]
+lazyk8s = lazyk8s.cli:main
